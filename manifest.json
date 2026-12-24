@@ -1,0 +1,22 @@
+{
+    "schemaVersion":  1,
+    "latestVersionCode":  10,
+    "latestVersionName":  "1.0.9",
+    "apkUrl":  "https://github.com/oswaldoafg/qwe_dat/releases/download/latest/Diario_Stock_Offline_arm64-v8a.apk",
+    "apkSha256":  "d434fb880a8b258e3fe6edc78ac035593aeb16edbfd7519acc895c74dd68fdce",
+    "apkUrls":  {
+                    "arm64-v8a":  "https://github.com/oswaldoafg/qwe_dat/releases/download/latest/Diario_Stock_Offline_arm64-v8a.apk",
+                    "armeabi-v7a":  "https://github.com/oswaldoafg/qwe_dat/releases/download/latest/Diario_Stock_Offline_armeabi-v7a.apk",
+                    "x86":  "https://github.com/oswaldoafg/qwe_dat/releases/download/latest/Diario_Stock_Offline_x86.apk",
+                    "x86_64":  "https://github.com/oswaldoafg/qwe_dat/releases/download/latest/Diario_Stock_Offline_x86_64.apk"
+                },
+    "apkSha256ByAbi":  {
+                           "arm64-v8a":  "d434fb880a8b258e3fe6edc78ac035593aeb16edbfd7519acc895c74dd68fdce",
+                           "armeabi-v7a":  "4d2b81de8f6682e26659947144354cc6caa93fdcd16ddd2acbfde3eb8deffee6",
+                           "x86":  "b5bdd793bccb30f172d556dcffa700973fbfc57307311d849cba28ba4d959f15",
+                           "x86_64":  "cde69747c4714a4721e753fe6350b8cec3913e3245d350fa9138039cd63f5280"
+                       },
+    "inventoryVersion":  "2026-12-24T00:55:56.2369359+00:00",
+    "inventoryUrl":  "https://raw.githubusercontent.com/oswaldoafg/qwe_dat/main/inventario.json",
+    "inventorySha256":  "f3c7fcf824a902634bdb258c1119899a64d60e69216da9c2f20f3b05cf3b0425"
+}
